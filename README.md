@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Devisetty Lakshmi Srinivas 👋</h1>
 
 <p align="center">
-  <b>AI/ML Engineer · Data Scientist</b> · M.Tech CSE (AI &amp; ML), Amrita Vishwa Vidyapeetham (graduating Dec 2026)<br/>
+  <b>AI/ML Engineer · Data Scientist</b> · M.Tech CSE (AI &amp; ML), Amrita Vishwa Vidyapeetham (2026)<br/>
   I build, train and evaluate deep learning models in Python and PyTorch across <b>computer vision</b>, <b>graph neural networks</b> and <b>NLP</b>, with a focus on evaluation that holds up.<br/>
   Open to entry-level <b>AI/ML Engineer · Data Scientist · Software Engineer</b> roles · Bengaluru, India
 </p>
@@ -18,7 +18,7 @@
 
 ## 🧑‍🔬 About
 
-- 🎓 Finishing an **M.Tech in CSE (AI &amp; ML)** at Amrita Vishwa Vidyapeetham (2024–2026). B.Tech CSE (AI), Parul Institute of Engineering &amp; Technology (2020–2024).
+- 🎓 Graduated with an **M.Tech in CSE (AI &amp; ML)** from Amrita Vishwa Vidyapeetham (2024–2026). B.Tech CSE (AI), Parul Institute of Engineering &amp; Technology (2020–2024).
 - 🔭 Dissertation: **CXB**, a ground-truth benchmark that tests whether graph neural network explanations find the true signal or a spurious shortcut under domain shift.
 - 🧪 I care about evaluation that holds up: leakage-free splits, leave-one-domain-out cross-validation, ablations and significance testing.
 - 🛠️ I implement models from the paper up: GCN, graph Transformers and attribution methods written from scratch in PyTorch, with unit tests and reproducible pipelines.
@@ -34,7 +34,7 @@
 
 | Project | What it does | Type | Status |
 |---|---|---|---|
-| [**CXB: Explainable GNN Benchmark under Shortcut Learning**](https://github.com/ZEROBYTE57/GNN-in-Medical-Imaging) | Injects a known signal into 848 real-world graphs (116 nodes each) from 19 data sources so feature-attribution methods can be scored against the exact answer. Shows that accuracy hides shortcut learning: a spurious source-specific signal takes up to **0.43** more of the top-attributed edges while out-of-distribution accuracy falls only 0.03–0.07. Counterfactual data augmentation (CF-Site) gives **+0.15 AUPRC** over standard training. GCN, BrainGNN, graph Transformer and Integrated Gradients implemented from scratch in PyTorch; leave-one-domain-out CV, bootstrap CIs, Holm-corrected tests. | M.Tech dissertation | 🚧 In progress |
+| [**CXB: Explainable GNN Benchmark under Shortcut Learning**](https://github.com/ZEROBYTE57/GNN-in-Medical-Imaging) | Injects a known signal into 848 real-world graphs (116 nodes each) from 19 data sources so feature-attribution methods can be scored against the exact answer. Shows that accuracy hides shortcut learning: a spurious source-specific signal takes up to **0.43** more of the top-attributed edges while out-of-distribution accuracy falls only 0.03–0.07. Counterfactual data augmentation (CF-Site) gives **+0.15 AUPRC** over standard training. GCN, BrainGNN, graph Transformer and Integrated Gradients implemented from scratch in PyTorch; leave-one-domain-out CV, bootstrap CIs, Holm-corrected tests. | M.Tech dissertation | ✅ Completed |
 | [**Multi-View CNN with SMOTE-Based Missing-View Synthesis**](https://github.com/ZEROBYTE57/SMOTE-MVDCNN) | 2.24M-parameter four-branch CNN with late feature fusion for binary image classification on incomplete, class-imbalanced multi-view data (CBIS-DDSM, 1,566 cases). SMOTE-based view synthesis grows complete four-view samples from 105 to 1,223. **84.02% accuracy, 92.86% recall, 85.25% F1, 93.24% ROC-AUC.** | M.Tech thesis | ✅ Completed |
 | [**LLM Response Preference Prediction**](https://github.com/ZEROBYTE57/LLM-Classfication-Finetuning) | Kaggle Chatbot Arena: predict which of two LLM answers a human preferred (A / B / tie, log loss) on 57K battles across 64 LLMs. EDA of per-model win rates and a Kaggle scoring bug fixed; 69 engineered features (length, refusals, structure) with GPU XGBoost reach **1.022 log loss** vs 1.097 for the class prior under prompt-grouped 5-fold CV, beating a fine-tuned DeBERTa-v3 baseline on the same fold (1.018 vs 1.078). | Kaggle | 🚧 In progress |
 | [**Road Object Detection (YOLOv3)**](https://github.com/ZEROBYTE57/intelunnati_INTEL-Trio) | YOLOv3 / Darknet-53 object-detection CNN in PyTorch: config parser, pre-trained weight loader, multi-scale detection layers and post-processing (box decoding, IoU, NMS). Inference on Indian Driving Dataset images timed against OpenCV's DNN module. | Intel Unnati industrial training | ✅ Completed |
