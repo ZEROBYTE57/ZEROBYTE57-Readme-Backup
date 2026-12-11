@@ -11,6 +11,7 @@
   <a href="https://linkedin.com/in/srinivas57d"><img src="https://img.shields.io/badge/LinkedIn-srinivas57d-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:srinivas57.dev@gmail.com"><img src="https://img.shields.io/badge/Email-srinivas57.dev-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://zerobyte57.github.io/blog/"><img src="https://img.shields.io/badge/Blog-9_articles-5C2D91?style=for-the-badge&logo=markdown&logoColor=white" alt="Blog"/></a>
+  <a href="https://zerobyte57.github.io/Devisetty_Lakshmi_Srinivas_M.Tech.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
 </p>
 
 ---
@@ -24,7 +25,7 @@
 
 ## 🔨 Currently building
 
-- **LLM response preference classifier** (Kaggle Chatbot Arena): validated baseline done; TF-IDF + LightGBM features next, then parameter-efficient fine-tuning.
+- **LLM response preference classifier** (Kaggle Chatbot Arena): GPU XGBoost on 69 engineered features reaches **1.022** cross-validated log loss (class prior 1.097), beating a fine-tuned DeBERTa-v3 baseline; QLoRA fine-tuning next.
 - Next: a **placement and job prep tracker** and **InterviewLab**, a mock-interview platform.
 
 ---
@@ -35,7 +36,7 @@
 |---|---|---|---|
 | [**CXB: Explainable GNN Benchmark under Shortcut Learning**](https://github.com/ZEROBYTE57/GNN-in-Medical-Imaging) | Injects a known signal into 848 real-world graphs (116 nodes each) from 19 data sources so feature-attribution methods can be scored against the exact answer. Shows that accuracy hides shortcut learning: a spurious source-specific signal takes up to **0.43** more of the top-attributed edges while out-of-distribution accuracy falls only 0.03–0.07. Counterfactual data augmentation (CF-Site) gives **+0.15 AUPRC** over standard training. GCN, BrainGNN, graph Transformer and Integrated Gradients implemented from scratch in PyTorch; leave-one-domain-out CV, bootstrap CIs, Holm-corrected tests. | M.Tech dissertation | 🚧 In progress |
 | [**Multi-View CNN with SMOTE-Based Missing-View Synthesis**](https://github.com/ZEROBYTE57/SMOTE-MVDCNN) | 2.24M-parameter four-branch CNN with late feature fusion for binary image classification on incomplete, class-imbalanced multi-view data (CBIS-DDSM, 1,566 cases). SMOTE-based view synthesis grows complete four-view samples from 105 to 1,223. **84.02% accuracy, 92.86% recall, 85.25% F1, 93.24% ROC-AUC.** | M.Tech thesis | ✅ Completed |
-| [**LLM Response Preference Prediction**](https://github.com/ZEROBYTE57/LLM-Classfication-Finetuning) | Kaggle Chatbot Arena: predict which of two LLM answers a human preferred (A / B / tie, log loss) on 57K battles across 64 LLMs. EDA of per-model win rates, a data-pipeline bug that broke Kaggle scoring found and fixed, validated baseline; text features next. | Kaggle | 🚧 In progress |
+| [**LLM Response Preference Prediction**](https://github.com/ZEROBYTE57/LLM-Classfication-Finetuning) | Kaggle Chatbot Arena: predict which of two LLM answers a human preferred (A / B / tie, log loss) on 57K battles across 64 LLMs. EDA of per-model win rates and a Kaggle scoring bug fixed; 69 engineered features (length, refusals, structure) with GPU XGBoost reach **1.022 log loss** vs 1.097 for the class prior under prompt-grouped 5-fold CV, beating a fine-tuned DeBERTa-v3 baseline on the same fold (1.018 vs 1.078). | Kaggle | 🚧 In progress |
 | [**Road Object Detection (YOLOv3)**](https://github.com/ZEROBYTE57/intelunnati_INTEL-Trio) | YOLOv3 / Darknet-53 object-detection CNN in PyTorch: config parser, pre-trained weight loader, multi-scale detection layers and post-processing (box decoding, IoU, NMS). Inference on Indian Driving Dataset images timed against OpenCV's DNN module. | Intel Unnati industrial training | ✅ Completed |
 | [**Portfolio website and blog**](https://github.com/ZEROBYTE57/ZEROBYTE57.github.io) | Responsive site and technical blog with a Python static-site build and offline support. CI/CD with 4 GitHub Actions workflows: builds, Playwright browser tests, link checks and scheduled data refreshes from REST and GraphQL APIs. | Web | ✅ Live |
 
